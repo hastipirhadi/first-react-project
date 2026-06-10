@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@theme {
+  --color-*: initial;
+
+  --color-bg-100: #e4e7e6;
+  --color-bg-200: #f2f2f2;
+  --color-bg-hover-100: hsl(0, 0%, 90%);
+  --color-border: hsl(0, 0%, 0%, .1);;
+}
